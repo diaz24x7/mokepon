@@ -1,0 +1,213 @@
+@font-face {
+  font-family: 'Roboto Mono';
+  src: url('../fonts/RobotoMono/RobotoMono-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Roboto Mono';
+  src: url('../fonts/RobotoMono/RobotoMono-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 700;
+  font-style: italic;
+}
+
+
+
+
+/* Color Theme Swatches in HSLA */
+/* Color Theme Swatches in Hex */
+.Elfo-Nocturno-Muted-1-hex {
+  color: #BFADD9;
+}
+
+.Elfo-Nocturno-Muted-2-hex {
+  color: #807BA6;
+}
+
+.Elfo-Nocturno-Muted-3-hex {
+  color: #D0E5F2;
+}
+
+.Elfo-Nocturno-Muted-4-hex {
+  color: #127CA6;
+}
+
+.Elfo-Nocturno-Muted-5-hex {
+  color: #A4A66A;
+}
+
+
+body {
+  background-color: #807BA6;
+}
+
+body,
+button,
+h1 {
+  font-family: 'Roboto Mono', monospace;
+}
+
+em {
+  font-style: italic;
+}
+
+#seleccionar-mascota {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.titulo {
+  color: black;
+  font-weight: 900;
+  font-size: 60px;
+  text-align: center;
+}
+
+.subtitulo {
+  font-size: 25px;
+  text-align: center;
+}
+
+.tarjetas,
+.eligeAtaques {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+
+
+.tarjeta-de-mokepon {
+  width: 100px;
+  background: #D0E5F2;
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta-de-mokepon p {
+  margin: 10px 0 0;
+  text-align: center;
+}
+
+input {
+  display: none;
+}
+
+input:checked+label {
+  background: #127CA6;
+  color: #D0E5F2;
+  font-weight: 900;
+}
+
+#boton-mascota,
+#ver-mapa button {
+  max-width: 320px;
+  width: 100%;
+  border-radius: 10px;
+  border: 0px solid;
+  background: #BFADD9;
+  color: #000;
+  padding: 10px 0;
+  margin: 20px 0;
+  font-weight: 900;
+  font-size: 17px;
+}
+
+
+#seleccionar-ataque {
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.btnAtaque {
+  width: 150px;
+  border-radius: 10px;
+  border: 0px solid;
+  background: #BFADD9;
+  color: #000;
+  padding: 10px 0;
+  margin: 10px;
+  font-weight: 900;
+  font-size: 17px;
+}
+
+
+#mensajes {
+  max-width: 505px;
+  width: 100%;
+  border-radius: 10px;
+  background: #127CA6;
+  color: #D0E5F2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  border: 24px solid #D0E5F2;
+  padding: 20px 50px;
+}
+
+#resultado {
+  font-size: 45px;
+  margin: 5px 20px;
+  text-align: center;
+}
+
+#boton-reiniciar {
+  background-color: #D0E5F2;
+  color: #127CA6;
+  font-size: 23px;
+  width: 250px;
+  padding: 10px 20px;
+}
+
+.ataques {
+  display: grid;
+  grid-template-columns: repeat(2, 100px);
+  text-align: center;
+  font-size: 22px;
+  width: 100%;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+#ver-mapa {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#mapa {
+  border-radius: 10px;
+}
+
+
+#ver-mapa button {
+  width: 100px;
+  margin: 10px 0;
+}
+
+@media (max-width: 500px) {
+  
+  .eligeAtaques,
+  .tarjetas {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  #ver-mapa div{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+  }
+}
